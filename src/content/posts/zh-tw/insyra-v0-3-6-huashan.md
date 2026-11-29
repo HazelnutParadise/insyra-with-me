@@ -1,5 +1,5 @@
 ---
-title: "台股 API 怎麼用 Go 接？富果、FinMind、上市櫃清單、央行利率"
+title: "台股 API 怎麼用 Go 接？富果、FinMind、上市櫃清單、央行利率一把抓"
 description: "台股 API 用 Go 怎麼接？Insyra v0.3.6 可抓富果行情、FinMind 期貨三大法人、上市櫃與下市櫃清單、央行隔夜拆款與定存利率，結果直接是 DataTable。附程式碼，並列出升級前的 5 個破壞性變更。"
 pubDate: 2026-11-29
 category: releases
