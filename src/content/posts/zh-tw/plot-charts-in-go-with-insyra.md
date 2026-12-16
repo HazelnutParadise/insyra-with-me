@@ -8,7 +8,7 @@ faq: [{"q":"Go 語言畫圖表要用哪個套件？","a":"看圖表最後要放�
 draft: false
 ---
 
-資料分析做完，最後一步通常是畫圖。用 Go 語言也能畫，而且不用另外開 Python。這篇用 [Insyra](https://github.com/HazelnutParadise/insyra)（Go 語言的資料分析套件）畫 7 種常用圖表：折線圖、長條圖、直方圖、散佈圖、盒鬚圖、圓餅圖、K 線圖，每一種都附上可以直接跑的程式和畫出來的圖。
+資料分析做完，最後一步通常是畫圖。用 Go 語言也能畫，而且不用另外開 Python。這篇用 [Insyra](https://github.com/HazelnutParadise/insyra)（Go 語言的資料分析套件）畫 7 種常用圖表：折線圖、長條圖、直方圖、散佈圖、盒鬚圖、圓餅圖、K 線圖。每一種都附上可以直接跑的程式和畫出來的圖。
 
 先裝好 Insyra。一行就把所有子套件裝好，這篇用到的 `plot`、`gplot`、`py` 都包含在內：
 
@@ -69,7 +69,7 @@ DataList 的名字會自動變成圖例。銷售數字是這篇自己編的示�
 
 ## Go 語言長條圖怎麼做？輸出可以互動的 HTML
 
-呼叫 `plot.CreateBarChart`，每個系列給一個 `DataList`，存檔用 `plot.SaveHTML`（互動網頁）或 `plot.SavePNG`（圖片）。
+呼叫 `plot.CreateBarChart`，每個系列給一個 `DataList`，要互動網頁就用 `plot.SaveHTML` 存檔，要圖片就用 `plot.SavePNG`。
 
 ```go
 package main
@@ -149,7 +149,7 @@ func main() {
 
 ## Go 語言散佈圖怎麼畫？看兩個欄位有沒有關係
 
-把點依系列放進 `map[string][][]float64`，每個點是 `{x, y}`，再交給 `gplot.CreateScatterPlot`。map 的每個 key 會變成一個系列，有自己的點的形狀。
+把點依系列放進 `map[string][][]float64`，每個點是 `{x, y}`，再交給 `gplot.CreateScatterPlot`。map 的每個 key 會變成一個系列，有自己的點形狀。
 
 ```go
 package main

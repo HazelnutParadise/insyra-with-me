@@ -191,7 +191,7 @@ func main() {
 
 ![Histogram of iris petal length in 20 bins, with a tall cluster below 2 cm and a wider spread from 3 to 7 cm](../../../assets/posts/plot-charts-in-go-histogram.png "Histogram from gplot.CreateHistogram")
 
-The gap is the story: one species (setosa) has petals under 2 cm, and the other two spread from about 3 to 7 cm. With `Bins` at zero or below, `gplot` uses 10.
+The gap is what to look at: one species (setosa) has petals under 2 cm, and the other two spread from about 3 to 7 cm. With `Bins` at zero or below, `gplot` uses 10.
 
 ## How do you draw a scatter plot in Go?
 
@@ -422,7 +422,7 @@ ax.figure.savefig("out/violin.png", dpi=100)
 
 ![Violin plot of iris petal length by species drawn with seaborn, called from Go](../../../assets/posts/plot-charts-in-go-violin.png "seaborn violin plot called from Go through py")
 
-That's how to get a chart type neither Go library has, like this violin plot, without leaving the Go program. The first `py` call sets up the Python environment with `uv`, so it takes a while once. For more on splitting work between the two languages, see [Golang vs Python for data analysis](/posts/go-vs-python-for-data-analysis/).
+That's how you get a chart type neither Go library has, like this violin plot, and the rest of the program stays in Go. The first `py` call sets up the Python environment with `uv`, so it takes a while once. For more on how to split work between the two languages, see [Golang vs Python for data analysis](/posts/go-vs-python-for-data-analysis/).
 
 ## Missing a chart type in Golang? Open an issue
 
