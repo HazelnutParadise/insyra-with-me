@@ -226,7 +226,7 @@ RowNames   A(setosa)  B(versicolor)  C(virginica)
 0:                 0              0             1
 ```
 
-200 棵樹的森林答對 26 朵（0.8667），比單一棵決策樹少對 1 朵。測試集只有 30 朵，1 朵就是 3.3 個百分點，只看一次切分分不出誰比較好，要比的話請看後面的交叉驗證。
+200 棵樹的森林答對 26 朵（0.8667），比單一棵決策樹少對 1 朵。測試集只有 30 朵，1 朵就是 3.3 個百分點，只看一次切分分不出誰比較好，要比的話，看後面的交叉驗證就好。
 
 另外兩個差別：森林的特徵重要性分散到 4 個欄位，花萼也有分到一點；`PredictProba` 會給每個品種一個機率，這朵測試花的機率全部落在 virginica。
 
@@ -493,7 +493,7 @@ scikit-learn accuracy: 0.9000
 same prediction on 30 of 30 test flowers
 ```
 
-第一次執行 `py` 時會用 `uv` 建 Python 環境，要等一下。反過來也一樣：需要的模型只有 Python 有，就透過 `py` 呼叫，其他部分繼續用 Go 寫。Go 和 Python 怎麼分工，可以看 [Golang Python 比較：資料分析用哪個？](/zh-tw/posts/go-vs-python-for-data-analysis/)。
+第一次執行 `py` 時會用 `uv` 建 Python 環境，要等一下。反過來也一樣：需要的模型只有 Python 有，就用 `py` 呼叫，其他部分繼續用 Go 寫。Go 和 Python 怎麼分工，可以看 [Golang Python 比較：資料分析用哪個？](/zh-tw/posts/go-vs-python-for-data-analysis/)。
 
 ## Golang 模型怎麼匯出 ONNX？
 
@@ -539,7 +539,7 @@ func main() {
 wrote iris_forest.onnx
 ```
 
-能匯出的有線性、Ridge、Lasso、邏輯迴歸、決策樹、隨機森林、梯度提升，以及包含 Insyra scaler、encoder（預設設定）的 pipeline。KNN、KMeans、PCA 和多項式、指數、對數迴歸不能匯出，`ExportONNX` 會在寫檔之前就回傳錯誤。
+能匯出的有線性、Ridge、Lasso、邏輯迴歸、決策樹、隨機森林、梯度提升，還有包含 Insyra scaler、encoder（預設設定）的 pipeline。KNN、KMeans、PCA 和多項式、指數、對數迴歸不能匯出，`ExportONNX` 會在寫檔之前就回傳錯誤。
 
 ## Golang 機器學習還缺什麼功能？到 GitHub 開 issue
 
