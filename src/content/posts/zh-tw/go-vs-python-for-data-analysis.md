@@ -1,6 +1,7 @@
 ---
 title: "Golang Python 比較：資料分析用哪個？5 個差異與適合情境"
-description: "Golang 和 Python 做資料分析差在哪？從部署、Jupyter、套件生態、統計、型別 5 個差異比較，附 Go 語言 t 檢定、ANOVA、迴歸範例，以及在 Go 裡直接呼叫 Python 的寫法。"
+seoTitle: "Pandas vs Go：Golang 和 Python 資料分析比較，5 個差異與適合情境"
+description: "pandas 和 Go 做資料分析差在哪？比較 Golang 與 Python 的 5 個差異（部署、Jupyter、套件、統計、型別），附 t 檢定、迴歸範例和在 Go 裡呼叫 pandas 的寫法。"
 pubDate: 2026-11-25
 category: guides
 tags: ["比較", "資料分析", "golang", "go語言", "python", "統計", "pandas"]
