@@ -27,7 +27,7 @@ const ld = [
 ];
 if (d.faq?.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
-<Base title={d.title} description={d.description} image={ogImage} type="article" jsonLd={ld} lang="zh-Hant-TW"
+<Base title={d.seoTitle ?? d.title} description={d.description} image={ogImage} type="article" jsonLd={ld} lang="zh-Hant-TW"
   publishedTime={d.pubDate.toISOString()} modifiedTime={d.updatedDate?.toISOString()}>
   <div class="wrap layout">
     <article>
